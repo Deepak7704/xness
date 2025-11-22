@@ -20,9 +20,14 @@ export const TradingHeader = () => {
          
 
           <div className="flex items-center gap-2">
+           <div>Balance: $10,000</div>
+
+
            
 
-            <Button  onClick={logout} className="bg-trading-info hover:bg-trading-info/90 text-white px-4 cursor-pointer">
+            <Button onClick={logout} className="bg-trading-info hover:bg-trading-info/90 text-white px-4 cursor-pointer">
+              Logout
+            </Button>
               Logout
             </Button>
           </div>

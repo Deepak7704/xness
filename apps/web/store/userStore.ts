@@ -15,5 +15,8 @@ export const useUserStore = create<UserState>((set) => ({
   logout: () => {
     localStorage.removeItem("token");
     set({ token: null });
+  }
+    localStorage.removeItem("token");
+    set({ token: null });
   },
 }));
